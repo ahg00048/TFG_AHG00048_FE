@@ -1,0 +1,12 @@
+{
+  "name": "tfg_ahg00048_fe",
+  "version": "1.0.0",
+  "description": "TFG - Frontend de ahg00048@red.ujaen.es",
+  "license": "ISC",
+  "author": "Antonio Huesa Guardiola - ahg00048@red.ujaen.es",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
